@@ -105,7 +105,7 @@ footer .links{font-size:14px}
 <main>
 <section class="hero" id="top">
   <div class="main">
-    <div class="kicker mono">Nepal · Oct 2026</div>
+    <div class="kicker mono">Nepal · Nov 2026</div>
     <h1 class="serif">Ram Chandra Giri</h1>
     <p class="lede serif">I model non-linear and chaotic systems with my own integrators, and check every result against a conservation law or an independent reference.</p>
     <p class="sub">MSc Physics · Physics educator · Preparing for a PhD in Computational Physics &amp; Nonlinear Dynamics.</p>
@@ -118,17 +118,18 @@ footer .links{font-size:14px}
     </div>
   </div>
   <aside class="status mono" aria-label="Current status">
-    <div style="font-weight:600;margin-bottom:6px">STATUS · OCT 2026</div>
+    <div style="font-weight:600;margin-bottom:6px">STATUS · NOV 2026</div>
     <div class="row"><span>physics projects</span><span>5</span></div>
     <div class="row"><span>physverify checks in CI</span><span>40/40 pass</span></div>
-    <div class="row"><span>research software</span><span>physverify 0.6.0</span></div>
-    <div class="row"><span>next, from Nov</span><span style="color:var(--accent)">Lin. algebra</span></div>
+    <div class="row"><span>research software</span><span>physverify 0.10.0</span></div>
+    <div class="row"><span>data</span><span>RK catalogue 0.1.0</span></div>
+    <div class="row"><span>next</span><span style="color:var(--accent)">1D lattice modes</span></div>
     <div class="note">Hardware: 8 GB laptop, CPU-only.</div>
   </aside>
 </section>
 
 <section id="physverify">
-  <div class="head"><h2 class="serif">§1 &nbsp;Main work: physverify</h2><span class="mono">research software · MIT</span></div>
+  <div class="head"><h2 class="serif">§1 &nbsp;Main work: physverify and the RK catalogue</h2><span class="mono">research software and data</span></div>
   <div class="card">
     <h3 class="serif">Does the simulation solve the equations it claims?</h3>
     <p style="margin:0;max-width:760px;color:var(--ink2)">physverify checks that a simulation solves the equations it claims, at the order of accuracy it claims, not just that it runs. It runs your solver at several resolutions, measures the error, and gives PASS, FAIL or INCONCLUSIVE with a reason. Convergence-order, conservation and manufactured-solution checks for ODE and 1D PDE solvers; a static <span class="mono">scan</span> for Runge-Kutta tables, grid spacings and physical constants. Needs only NumPy.</p>
@@ -144,6 +145,15 @@ footer .links{font-size:14px}
       <a href="https://doi.org/10.5281/zenodo.23534512">doi:10.5281/zenodo.23534512</a>
     </div>
     <p class="small" style="margin:16px 0 0">Limits: works best for ODEs; PDEs in 1D so far. A PASS means these checks found nothing wrong, not that the simulation is proven correct.</p>
+  </div>
+  <div class="card" style="margin-top:20px">
+    <h3 class="serif">runge-kutta-catalog <span class="small mono">v0.1.0 · Nov 2026</span></h3>
+    <p style="margin:0;max-width:760px;color:var(--ink2)">Runge–Kutta Butcher tableaux with original sources, order checks and errata. 826 tableaux read from 34 open-source libraries at pinned versions, each checked against the order conditions with physverify; 40 methods compared with their first published source. Tables with defects not yet confirmed by maintainers are held back. The libraries were chosen by availability, so the counts are not an error rate for numerical software.</p>
+    <div class="links mono">
+      <a href="https://github.com/rcgiri-physics/runge-kutta-catalog">GitHub</a>
+      <a href="https://github.com/rcgiri-physics/runge-kutta-catalog/blob/main/ERRATA.md">Errata</a>
+      <a href="https://doi.org/10.5281/zenodo.24412889">doi:10.5281/zenodo.24412889</a>
+    </div>
   </div>
 </section>
 
@@ -212,7 +222,9 @@ footer .links{font-size:14px}
     <li><span class="when mono">2026-05</span><div class="what"><b>Double pendulum · Lorenz attractor</b><div>Euler-Lagrange derivation, Poincaré sections, bifurcation mapping, λ_max.</div></div><span class="stamp">DONE</span></li>
     <li><span class="when mono">2026-06/09</span><div class="what"><b>Applied work</b><div><a href="https://mcqplex.com">MCQplex</a> (NEB exam prep), school routine planner, <a href="https://github.com/rcgiri-physics/llm-free-cascade">llm-free-cascade</a>, <a href="https://github.com/rcgiri-physics/pdf-render-pool">pdf-render-pool</a>, <a href="https://github.com/rcgiri-physics/mongo-job-lock">mongo-job-lock</a>.</div></div><span class="stamp">LIVE</span></li>
     <li><span class="when mono">2026-10</span><div class="what"><b>physverify 0.1 → 0.6.0</b><div>Verification tool for simulations; added to CI on all five physics projects.</div></div><span class="stamp">RELEASED</span></li>
-    <li><span class="when mono">2026-11 →</span><div class="what"><b>Computational linear algebra</b><div>Eigenvalue problems, Lanczos, normal modes. Then Numba / C++ acceleration → PDEs and lattice systems → multi-core parameter sweeps.</div></div><span class="stamp next">NEXT</span></li>
+    <li><span class="when mono">2026-11</span><div class="what"><b><a href="https://github.com/rcgiri-physics/runge-kutta-catalog">runge-kutta-catalog</a> 0.1.0</b><div>826 Butcher tableaux from 34 libraries, with original sources, order checks and errata.</div></div><span class="stamp">RELEASED</span></li>
+    <li><span class="when mono">2026-11</span><div class="what"><b>1D lattice normal modes</b><div>Computational linear algebra: started, not finished.</div></div><span class="stamp">IN PROGRESS</span></li>
+    <li><span class="when mono">2026-12 →</span><div class="what"><b>Finish the 1D lattice</b><div>Eigenvalue problems, normal modes, then Lanczos. Then Numba / C++ acceleration → PDEs and lattice systems → multi-core parameter sweeps.</div></div><span class="stamp next">NEXT</span></li>
   </ol>
 </section>
 
